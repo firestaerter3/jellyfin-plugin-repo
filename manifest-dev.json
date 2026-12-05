@@ -8,6 +8,14 @@
         "category": "General",
         "versions": [
             {
+                "version": "2.0.38.0",
+                "changelog": "Fixed: a series whose provider lists the same episode number twice in a season (under two stream ids) was fetched and rewritten on every sync, because the plugin can only write one file per episode number and then counted the series as incomplete. Such series are now skipped like any other once their files are there. The first sync after updating fetches each affected series one more time. Also: a missing episode file is now restored even when an old file of an episode the provider no longer lists is still in the folder.",
+                "targetAbi": "12.0.0.0",
+                "sourceUrl": "https://github.com/firestaerter3/Jellyfin-Xtream-Library/releases/download/v2.0.38.0/jellyfin-xtream-library_2.0.38.0.zip",
+                "checksum": "b84ef296da70fdd09525585e008dfd29",
+                "timestamp": "2026-12-05T20:56:28Z"
+            },
+            {
                 "version": "2.0.37.0",
                 "changelog": "Fixed, for setups with \"Cleanup Orphaned Files\" off and SmartSkipExisting set to false in the plugin's configuration file: a series whose id changed (for example when the provider starts sending a TMDb id) got a second folder next to the one it already had, so it showed up twice in Jellyfin. The existing folder is now kept, and incremental syncs no longer read every series again on each run. Nothing changes with the default settings. Thanks to ibaniski for the fix.",
                 "targetAbi": "12.0.0.0",
