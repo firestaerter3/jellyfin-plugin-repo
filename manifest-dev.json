@@ -9,7 +9,7 @@
         "versions": [
             {
                 "version": "2.0.37.0",
-                "changelog": "Fixed: with both \"Skip existing\" and orphan cleanup turned off, a series whose id changed (for example when the provider starts sending a TMDb id) got a second folder next to the one it already had, so it showed up twice in Jellyfin. The existing folder is now kept. With both settings off, incremental syncs also no longer read every series again on each run. Thanks to ibaniski for the fix.",
+                "changelog": "Fixed, for setups with \"Cleanup Orphaned Files\" off and SmartSkipExisting set to false in the plugin's configuration file: a series whose id changed (for example when the provider starts sending a TMDb id) got a second folder next to the one it already had, so it showed up twice in Jellyfin. The existing folder is now kept, and incremental syncs no longer read every series again on each run. Nothing changes with the default settings. Thanks to ibaniski for the fix.",
                 "targetAbi": "12.0.0.0",
                 "sourceUrl": "https://github.com/firestaerter3/Jellyfin-Xtream-Library/releases/download/v2.0.37.0/jellyfin-xtream-library_2.0.37.0.zip",
                 "checksum": "152acf63de6c26a171b3a281c7168e25",
