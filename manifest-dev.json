@@ -8,6 +8,14 @@
         "category": "General",
         "versions": [
             {
+                "version": "2.0.36.0",
+                "changelog": "Fixed, for two or more providers that share one library path: each provider took the other's episodes for its own and tried to clean them up. When the other provider had many episodes, the safety limit stopped episode cleanup on every sync, so episodes a provider removed stayed in the library. When it had only a few, they were deleted and written back on every sync, so they could lose their watched status. Each provider now cleans up only its own episodes, as it already did for movies.",
+                "targetAbi": "12.0.0.0",
+                "sourceUrl": "https://github.com/firestaerter3/Jellyfin-Xtream-Library/releases/download/v2.0.36.0/jellyfin-xtream-library_2.0.36.0.zip",
+                "checksum": "543d919e2f347a7a799684c1495491db",
+                "timestamp": "2026-12-05T08:40:20Z"
+            },
+            {
                 "version": "2.0.35.0",
                 "changelog": "Movie lookups during a sync ask TheMovieDb only, instead of every movie metadata provider enabled on the server. With another movie provider enabled (one that is slow or fails), each title used to send a request there as well, although only the TMDb id is used.",
                 "targetAbi": "12.0.0.0",
