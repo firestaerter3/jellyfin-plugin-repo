@@ -8,6 +8,14 @@
         "category": "General",
         "versions": [
             {
+                "version": "2.0.39.0",
+                "changelog": "New: \"Keep one stream per version label\" in a provider's settings. When two streams of a film get the same language label, for example \"DE\" from two catalogues, only the one with the lowest stream id is written, so the version picker shows \"DE\" once instead of \"DE\" and \"DE - 813658\". If that stream leaves the provider, its file is rewritten in place for the next one, so watched state is kept. The trade-off is that no spare stream is left if the kept one stops working. It needs language labels and grouping by TMDB id, has no effect in Dispatcharr mode, and turning it on or off makes the next sync a full one. Fixed: a full sync could move a movie into another film's folder with the same title (two \"The Meg\" folders, for example), or give a grouped version a folder of its own when the provider answered without a TMDB id. A movie whose file is already in a folder now stays there as long as its title is unchanged. Thanks to Infrecon for this release.",
+                "targetAbi": "12.0.0.0",
+                "sourceUrl": "https://github.com/firestaerter3/Jellyfin-Xtream-Library/releases/download/v2.0.39.0/jellyfin-xtream-library_2.0.39.0.zip",
+                "checksum": "e20ee605b16226a747be6d16f3438a7d",
+                "timestamp": "2026-12-08T21:34:45Z"
+            },
+            {
                 "version": "2.0.38.0",
                 "changelog": "Fixed: a series whose provider lists the same episode number twice in a season (under two stream ids) was fetched and rewritten on every sync, because the plugin can only write one file per episode number and then counted the series as incomplete. Such series are now skipped like any other once their files are there. The first sync after updating fetches each affected series one more time. Also: a missing episode file is now restored even when an old file of an episode the provider no longer lists is still in the folder.",
                 "targetAbi": "12.0.0.0",
